@@ -11,7 +11,14 @@ function removeDuplicates(){
 
 console.log(removeDuplicates())
 ```
-// ===========================================================================
+//
+
+filter() method loops through an array and create a new array Containing only element which satisfied the condition. 
+
+indexOf() method return the index of the first occurrence of an element. 
+
+
+=========================================================================
 
 ## Without built in function
 
